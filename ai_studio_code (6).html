@@ -1,0 +1,1696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎁 SECRET NEW YEAR FRIEND 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-deep: #07050d;
+      --bg-purple: #1b0c30;
+      --bg-card: rgba(18, 12, 32, 0.84);
+      --gold-light: #fff0b3;
+      --gold-main: #e5b84b;
+      --gold-dark: #a67c1e;
+      --purple-glow: #9333ea;
+      --purple-soft: #c084fc;
+      --white: #ffffff;
+      --text-muted: #c8bddf;
+      --border-gold: rgba(229, 184, 75, 0.35);
+      --shadow-gold: 0 0 35px rgba(229, 184, 75, 0.2);
+      --shadow-purple: 0 20px 60px rgba(109, 40, 217, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100%;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #2a114d 0%, #120822 45%, #07050d 100%);
+      color: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* Fullscreen Fireworks & Confetti Canvas */
+    #fx-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    /* Subtle Ambient Sparkles */
+    .ambient-glow {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(90px);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.45;
+    }
+
+    .glow-1 {
+      width: 360px;
+      height: 360px;
+      background: radial-gradient(circle, rgba(147, 51, 234, 0.5), transparent 70%);
+      top: -100px;
+      left: -80px;
+      animation: floatGlow 10s ease-in-out infinite alternate;
+    }
+
+    .glow-2 {
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(229, 184, 75, 0.3), transparent 70%);
+      bottom: -120px;
+      right: -80px;
+      animation: floatGlow 12s ease-in-out infinite alternate-reverse;
+    }
+
+    @keyframes floatGlow {
+      from { transform: translate(0, 0) scale(1); }
+      to { transform: translate(30px, 25px) scale(1.12); }
+    }
+
+    /* Main Layout */
+    .page-shell {
+      position: relative;
+      z-index: 2;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 16px 28px;
+    }
+
+    /* Top Header & Countdown */
+    .top-bar {
+      width: 100%;
+      max-width: 720px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(229, 184, 75, 0.16), rgba(147, 51, 234, 0.2));
+      border: 1px solid var(--border-gold);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .countdown-strip {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .countdown-box {
+      background: rgba(15, 10, 28, 0.75);
+      border: 1px solid rgba(229, 184, 75, 0.28);
+      backdrop-filter: blur(12px);
+      border-radius: 12px;
+      padding: 8px 14px;
+      min-width: 68px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .countdown-num {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      background: linear-gradient(180deg, var(--white), var(--gold-main));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.1;
+    }
+
+    .countdown-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .countdown-celebrate {
+      font-family: 'Cinzel', serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border-gold);
+      background: rgba(229, 184, 75, 0.14);
+    }
+
+    /* Main Glass Card */
+    .main-card {
+      width: 100%;
+      max-width: 560px;
+      background: var(--bg-card);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid var(--border-gold);
+      border-radius: 28px;
+      padding: 36px 28px;
+      box-shadow: var(--shadow-purple), var(--shadow-gold), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+
+    .main-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(229, 184, 75, 0.08) 0%, transparent 40%, rgba(147, 51, 234, 0.08) 100%);
+      pointer-events: none;
+    }
+
+    .card-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+    }
+
+    /* Animated CSS Gift Box */
+    .gift-stage {
+      height: 112px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      perspective: 600px;
+    }
+
+    .gift-box {
+      position: relative;
+      width: 78px;
+      height: 68px;
+      animation: giftFloat 3.2s ease-in-out infinite;
+    }
+
+    .gift-box.shaking {
+      animation: giftShake 0.55s ease-in-out infinite;
+    }
+
+    .gift-box.opened .gift-lid {
+      transform: translateY(-38px) rotate(-14deg) scale(1.04);
+      opacity: 0;
+    }
+
+    .gift-box.opened .gift-rays {
+      opacity: 1;
+      transform: scale(1.4);
+    }
+
+    .gift-body {
+      position: absolute;
+      bottom: 0;
+      left: 4px;
+      width: 70px;
+      height: 52px;
+      background: linear-gradient(145deg, #7e22ce, #4c1d95);
+      border: 1.5px solid rgba(255, 240, 179, 0.45);
+      border-radius: 8px;
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.55), 0 0 22px rgba(147, 51, 234, 0.45);
+    }
+
+    .gift-ribbon-v {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      width: 14px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--gold-light), var(--gold-main), var(--gold-dark));
+    }
+
+    .gift-lid {
+      position: absolute;
+      top: 2px;
+      left: 0;
+      width: 78px;
+      height: 20px;
+      background: linear-gradient(145deg, #9333ea, #5b21b6);
+      border: 1.5px solid rgba(255, 240, 179, 0.55);
+      border-radius: 6px;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+      z-index: 3;
+    }
+
+    .gift-lid::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      width: 14px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--gold-light), var(--gold-main));
+    }
+
+    .gift-bow {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 34px;
+      height: 14px;
+    }
+
+    .gift-bow::before,
+    .gift-bow::after {
+      content: "";
+      position: absolute;
+      width: 16px;
+      height: 13px;
+      border: 3px solid var(--gold-light);
+      border-radius: 50% 50% 0 50%;
+      background: rgba(229, 184, 75, 0.25);
+    }
+
+    .gift-bow::before {
+      left: 0;
+      transform: rotate(-18deg);
+    }
+
+    .gift-bow::after {
+      right: 0;
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(18deg);
+    }
+
+    .gift-rays {
+      position: absolute;
+      inset: -25px;
+      background: radial-gradient(circle, rgba(255, 240, 179, 0.85) 0%, rgba(229, 184, 75, 0.25) 45%, transparent 70%);
+      border-radius: 50%;
+      opacity: 0;
+      transition: all 0.5s ease;
+      pointer-events: none;
+    }
+
+    @keyframes giftFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    @keyframes giftShake {
+      0%, 100% { transform: rotate(0deg) scale(1.04); }
+      20% { transform: rotate(-8deg) scale(1.08); }
+      40% { transform: rotate(8deg) scale(1.08); }
+      60% { transform: rotate(-6deg) scale(1.06); }
+      80% { transform: rotate(6deg) scale(1.06); }
+    }
+
+    /* Typography */
+    h1.hero-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.65rem, 4.5vw, 2.35rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 10px;
+      background: linear-gradient(135deg, #ffffff 10%, var(--gold-light) 50%, var(--gold-main) 95%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 4px 30px rgba(229, 184, 75, 0.15);
+    }
+
+    .hero-subtitle {
+      font-size: 0.96rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+      max-width: 440px;
+      margin: 0 auto 24px;
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.8rem;
+      color: var(--gold-light);
+      margin-bottom: 22px;
+    }
+
+    /* Form Controls */
+    .form-group {
+      text-align: left;
+      margin-bottom: 18px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+
+    .select-wrap {
+      position: relative;
+    }
+
+    .select-wrap::after {
+      content: "▾";
+      position: absolute;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--gold-main);
+      font-size: 1.1rem;
+      pointer-events: none;
+    }
+
+    select.name-select {
+      width: 100%;
+      appearance: none;
+      -webkit-appearance: none;
+      background: rgba(9, 6, 18, 0.88);
+      border: 1.5px solid rgba(229, 184, 75, 0.4);
+      border-radius: 14px;
+      padding: 15px 44px 15px 18px;
+      font-size: 1rem;
+      font-family: inherit;
+      font-weight: 600;
+      color: var(--white);
+      cursor: pointer;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    select.name-select:focus {
+      outline: none;
+      border-color: var(--gold-light);
+      box-shadow: 0 0 0 4px rgba(229, 184, 75, 0.18);
+    }
+
+    select.name-select option {
+      background: #140b26;
+      color: var(--white);
+    }
+
+    .select-error {
+      animation: nudge 0.35s ease;
+      border-color: #fb7185 !important;
+    }
+
+    @keyframes nudge {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-6px); }
+      75% { transform: translateX(6px); }
+    }
+
+    /* Buttons */
+    .btn-primary {
+      width: 100%;
+      min-height: 54px;
+      border: none;
+      border-radius: 14px;
+      padding: 15px 24px;
+      font-family: inherit;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #160926;
+      background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold-main) 55%, #f59e0b 100%);
+      box-shadow: 0 10px 28px rgba(229, 184, 75, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      transform: skewX(-20deg);
+      animation: btnShine 3.6s infinite;
+    }
+
+    @keyframes btnShine {
+      0%, 75% { left: -100%; }
+      100% { left: 160%; }
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(229, 184, 75, 0.48);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-secondary {
+      width: 100%;
+      min-height: 46px;
+      border-radius: 12px;
+      padding: 11px 18px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: var(--border-gold);
+    }
+
+    .btn-purple {
+      width: 100%;
+      min-height: 48px;
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--white);
+      background: linear-gradient(135deg, #7e22ce, #581c87);
+      border: 1px solid rgba(192, 132, 252, 0.4);
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-purple:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 22px rgba(147, 51, 234, 0.4);
+    }
+
+    .privacy-note {
+      margin-top: 16px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Secret Gift Card Reveal View */
+    .reveal-view {
+      display: none;
+      animation: cardPopIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .reveal-view.active {
+      display: block;
+    }
+
+    @keyframes cardPopIn {
+      0% { opacity: 0; transform: scale(0.9) translateY(18px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .secret-gift-card {
+      position: relative;
+      background: linear-gradient(155deg, rgba(44, 17, 82, 0.95) 0%, rgba(15, 9, 28, 0.98) 65%, rgba(61, 41, 12, 0.65) 100%);
+      border: 2px solid var(--gold-main);
+      border-radius: 22px;
+      padding: 28px 20px;
+      margin: 8px 0 20px;
+      box-shadow: 0 0 40px rgba(229, 184, 75, 0.22), inset 0 0 30px rgba(147, 51, 234, 0.25);
+      overflow: hidden;
+    }
+
+    .secret-gift-card::before {
+      content: "✨ 2027 ✨";
+      position: absolute;
+      top: 12px;
+      right: 16px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--gold-light);
+      opacity: 0.75;
+    }
+
+    .card-from {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--purple-soft);
+      margin-bottom: 10px;
+    }
+
+    .card-prompt {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .friend-name-display {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.85rem, 6vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin: 10px 0 14px;
+      background: linear-gradient(135deg, #ffffff 0%, #fff0b3 45%, #e5b84b 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 4px 18px rgba(229, 184, 75, 0.35));
+      word-break: break-word;
+    }
+
+    .card-wish {
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: #e4dcf5;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      padding: 12px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .reveal-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 480px) {
+      .reveal-actions {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* Ticket Direct Greeting Banner */
+    .ticket-banner {
+      display: none;
+      background: rgba(229, 184, 75, 0.12);
+      border: 1px solid var(--border-gold);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 0.94rem;
+      color: var(--gold-light);
+    }
+
+    .ticket-banner strong {
+      color: var(--white);
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 2, 10, 0.82);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+      animation: fadeIn 0.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 440px;
+      background: #140b24;
+      border: 1px solid var(--border-gold);
+      border-radius: 22px;
+      padding: 26px 22px;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.75);
+      text-align: center;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 10px;
+    }
+
+    .modal-desc {
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .pin-input {
+      width: 100%;
+      text-align: center;
+      letter-spacing: 0.45em;
+      font-size: 1.5rem;
+      font-weight: 700;
+      padding: 13px 16px;
+      border-radius: 12px;
+      background: rgba(7, 5, 13, 0.9);
+      border: 1.5px solid var(--border-gold);
+      color: var(--gold-light);
+      margin-bottom: 10px;
+    }
+
+    .pin-input:focus {
+      outline: none;
+      border-color: var(--gold-light);
+      box-shadow: 0 0 0 4px rgba(229, 184, 75, 0.16);
+    }
+
+    .error-text {
+      color: #fb7185;
+      font-size: 0.84rem;
+      min-height: 20px;
+      margin-bottom: 12px;
+    }
+
+    .modal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* Organizer List */
+    .organizer-list {
+      text-align: left;
+      max-height: 270px;
+      overflow-y: auto;
+      margin: 14px 0;
+      padding-right: 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .org-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.86rem;
+    }
+
+    .org-badge {
+      font-size: 0.72rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .org-badge.done {
+      background: rgba(34, 197, 94, 0.18);
+      color: #86efac;
+    }
+
+    .org-badge.pending {
+      background: rgba(229, 184, 75, 0.15);
+      color: var(--gold-light);
+    }
+
+    .copy-mini-btn {
+      border: 1px solid var(--border-gold);
+      background: rgba(229, 184, 75, 0.14);
+      color: var(--gold-light);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .copy-mini-btn:hover {
+      background: rgba(229, 184, 75, 0.28);
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 0.78rem;
+      color: rgba(200, 189, 223, 0.65);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-link {
+      background: none;
+      border: none;
+      color: rgba(229, 184, 75, 0.75);
+      font-size: 0.78rem;
+      cursor: pointer;
+      text-decoration: underline;
+      font-family: inherit;
+    }
+
+    .footer-link:hover {
+      color: var(--gold-light);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(18, 12, 32, 0.96);
+      border: 1px solid var(--gold-main);
+      color: var(--gold-light);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s ease;
+      z-index: 60;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 440px) {
+      .main-card {
+        padding: 28px 18px;
+        border-radius: 22px;
+      }
+      .countdown-box {
+        min-width: 60px;
+        padding: 7px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="fx-canvas"></canvas>
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <div class="page-shell">
+    <!-- Header & New Year 2027 Countdown -->
+    <header class="top-bar">
+      <div class="brand-pill">🎁 SECRET NEW YEAR FRIEND 2027</div>
+      <div class="countdown-strip" id="countdown-strip" aria-live="polite">
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-days">00</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-hours">00</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-mins">00</span>
+          <span class="countdown-label">Mins</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-secs">00</span>
+          <span class="countdown-label">Secs</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Interactive Card -->
+    <main class="main-card">
+      <div class="card-content">
+        <!-- Animated Gift Box -->
+        <div class="gift-stage">
+          <div class="gift-box" id="gift-box">
+            <div class="gift-rays"></div>
+            <div class="gift-lid">
+              <div class="gift-bow"></div>
+            </div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIEW 1: Welcome & Name Selection -->
+        <section id="welcome-view">
+          <h1 class="hero-title">Find Your Secret New Year Friend</h1>
+          <p class="hero-subtitle">
+            Welcome to our College Gift Exchange 2027! Select your name below to privately discover who you'll be surprising this New Year.
+          </p>
+
+          <div class="status-chip" id="progress-chip">
+            ✨ <span id="reveal-count">0</span> of 23 Friends Revealed
+          </div>
+
+          <div class="ticket-banner" id="ticket-banner">
+            🎟️ Private Invite for <strong id="ticket-owner-name"></strong>
+          </div>
+
+          <div class="form-group" id="dropdown-group">
+            <label class="form-label" for="participant-select">Select Your Name</label>
+            <div class="select-wrap">
+              <select id="participant-select" class="name-select">
+                <option value="">-- Choose your name --</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="button" class="btn-primary" id="reveal-btn">
+            Reveal My New Year Friend 🎁
+          </button>
+
+          <p class="privacy-note">
+            🔒 100% Private &amp; One-to-One Matched. Your assignment is locked with your personal PIN so nobody else can peek and it never changes on refresh.
+          </p>
+        </section>
+
+        <!-- VIEW 2: Secret Gift Card Reveal -->
+        <section id="reveal-view" class="reveal-view" aria-live="polite">
+          <h1 class="hero-title" style="font-size: clamp(1.45rem, 4vw, 1.95rem);">
+            Your Secret Match Is Ready!
+          </h1>
+
+          <div class="secret-gift-card">
+            <div class="card-from">Private Card for <strong id="card-giver-name"></strong></div>
+            <div class="card-prompt">You are the Secret New Year Friend for</div>
+            <div class="friend-name-display" id="card-receiver-name">---</div>
+            <div class="card-wish">
+              🥂 Wishing you both an unforgettable <strong>Happy New Year 2027</strong>! Keep this match a secret until the gift exchange!
+            </div>
+          </div>
+
+          <div class="reveal-actions">
+            <button type="button" class="btn-purple" id="celebrate-again-btn">
+              Celebrate Again 🎆
+            </button>
+            <button type="button" class="btn-secondary" id="lock-hide-btn">
+              Hide &amp; Lock Secret 🔒
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div>College Group Secret New Year Friend • Class of 2027 • 23 Participants</div>
+      <button type="button" class="footer-link" id="open-organizer-btn">
+        ⚙️ Organizer Tools &amp; Multi-Phone Invite Links
+      </button>
+    </footer>
+  </div>
+
+  <!-- PIN Setup / Unlock Modal -->
+  <div class="modal-backdrop" id="pin-modal" role="dialog" aria-modal="true" aria-labelledby="pin-modal-title">
+    <div class="modal-box">
+      <h2 class="modal-title" id="pin-modal-title">Protect Your Secret</h2>
+      <p class="modal-desc" id="pin-modal-desc"></p>
+      <input
+        type="password"
+        inputmode="numeric"
+        maxlength="4"
+        pattern="[0-9]*"
+        class="pin-input"
+        id="pin-input"
+        placeholder="••••"
+        autocomplete="off"
+      />
+      <div class="error-text" id="pin-error"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="pin-cancel-btn">Cancel</button>
+        <button type="button" class="btn-primary" id="pin-confirm-btn" style="min-height:46px;font-size:0.95rem;">Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Organizer Modal (Private Links for Multi-Phone Sharing + Status) -->
+  <div class="modal-backdrop" id="organizer-modal" role="dialog" aria-modal="true" aria-labelledby="org-modal-title">
+    <div class="modal-box" style="max-width: 500px;">
+      <h2 class="modal-title" id="org-modal-title">Organizer Tools</h2>
+      <p class="modal-desc">
+        All 23 one-to-one assignments are pre-generated using a secure random derangement.
+        If your friends are on <strong>23 different phones</strong>, copy &amp; send each person their private link below so everyone shares the exact same draw!
+      </p>
+
+      <div class="organizer-list" id="organizer-list"></div>
+
+      <div class="modal-actions" style="margin-top: 12px;">
+        <button type="button" class="btn-secondary" id="org-reset-btn" style="border-color: rgba(251, 113, 133, 0.45); color: #fda4af;">
+          Reset All Draws
+        </button>
+        <button type="button" class="btn-primary" id="org-close-btn" style="min-height:46px;font-size:0.95rem;">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (() => {
+      // =========================================================
+      // 1. EXACT 23 PARTICIPANTS
+      // =========================================================
+      const PARTICIPANTS = [
+        "Aseel",
+        "Basith Zaman",
+        "Fathima Jumna",
+        "Shahla",
+        "Hanan",
+        "Julna",
+        "Nashwa",
+        "Neja",
+        "Nivedhya",
+        "Ameesha",
+        "Radhifa",
+        "Najla",
+        "Fadhil",
+        "Lazim",
+        "Amal",
+        "Adnan",
+        "Shahal",
+        "Faraz",
+        "Shahid",
+        "Dhiyan",
+        "Manih",
+        "Sanin",
+        "Arshaque"
+      ];
+
+      const STORAGE_KEY = "snyf_2027_vault_v1";
+      const SESSION_KEY = "snyf_2027_active_tab_user";
+      const VAULT_SECRET = "NY2027-COLLEGE-GOLD-PURPLE";
+
+      // =========================================================
+      // 2. CRYPTOGRAPHICALLY SECURE RANDOM DERANGEMENT
+      //    Generates all 23 one-to-one assignments together upfront:
+      //    - Nobody gets themselves
+      //    - Bijection (every person gives 1 & receives 1)
+      //    - Uniform distribution over all derangements via CSPRNG
+      // =========================================================
+      function cryptoRandomInt(max) {
+        const arr = new Uint32Array(1);
+        const limit = Math.floor(0x100000000 / max) * max;
+        let val;
+        do {
+          window.crypto.getRandomValues(arr);
+          val = arr[0];
+        } while (val >= limit);
+        return val % max;
+      }
+
+      function generateSecureDerangement(names) {
+        const n = names.length;
+        const indices = Array.from({ length: n }, (_, i) => i);
+        let isDerangement = false;
+
+        while (!isDerangement) {
+          for (let i = n - 1; i > 0; i--) {
+            const j = cryptoRandomInt(i + 1);
+            [indices[i], indices[j]] = [indices[j], indices[i]];
+          }
+          isDerangement = true;
+          for (let i = 0; i < n; i++) {
+            if (indices[i] === i) {
+              isDerangement = false;
+              break;
+            }
+          }
+        }
+
+        const assignments = {};
+        for (let i = 0; i < n; i++) {
+          assignments[names[i]] = names[indices[i]];
+        }
+        return assignments;
+      }
+
+      // =========================================================
+      // 3. OBFUSCATION & PERSISTENCE (Prevents casual peeking)
+      // =========================================================
+      function encodeData(obj) {
+        const json = JSON.stringify(obj);
+        const bytes = new TextEncoder().encode(json);
+        const keyBytes = new TextEncoder().encode(VAULT_SECRET);
+        const out = new Uint8Array(bytes.length);
+        for (let i = 0; i < bytes.length; i++) {
+          out[i] = bytes[i] ^ keyBytes[i % keyBytes.length];
+        }
+        let binary = "";
+        for (let i = 0; i < out.length; i++) {
+          binary += String.fromCharCode(out[i]);
+        }
+        return btoa(binary).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+      }
+
+      function decodeData(token) {
+        try {
+          const pad = token.replace(/-/g, "+").replace(/_/g, "/");
+          const binary = atob(pad);
+          const bytes = new Uint8Array(binary.length);
+          const keyBytes = new TextEncoder().encode(VAULT_SECRET);
+          for (let i = 0; i < binary.length; i++) {
+            bytes[i] = binary.charCodeAt(i) ^ keyBytes[i % keyBytes.length];
+          }
+          const json = new TextDecoder().decode(bytes);
+          return JSON.parse(json);
+        } catch {
+          return null;
+        }
+      }
+
+      function hashPin(name, pin) {
+        // Lightweight deterministic hash for 4-digit PIN verification
+        const str = `${VAULT_SECRET}:${name}:${pin}`;
+        let h = 2166136261;
+        for (let i = 0; i < str.length; i++) {
+          h ^= str.charCodeAt(i);
+          h = Math.imul(h, 16777619);
+        }
+        return (h >>> 0).toString(16);
+      }
+
+      function validateVault(vault) {
+        if (!vault || !vault.assignments || typeof vault.assignments !== "object") return false;
+        const givers = Object.keys(vault.assignments);
+        const receivers = Object.values(vault.assignments);
+        if (givers.length !== PARTICIPANTS.length) return false;
+        const receiverSet = new Set(receivers);
+        if (receiverSet.size !== PARTICIPANTS.length) return false;
+        for (const p of PARTICIPANTS) {
+          if (!vault.assignments[p] || vault.assignments[p] === p || !receiverSet.has(p)) {
+            return false;
+          }
+        }
+        return true;
+      }
+
+      function loadOrCreateVault() {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = decodeData(raw);
+          if (validateVault(parsed)) {
+            return parsed;
+          }
+        }
+        const freshVault = {
+          createdAt: Date.now(),
+          assignments: generateSecureDerangement(PARTICIPANTS),
+          revealed: {} // { [name]: { pinHash: string, revealedAt: number } }
+        };
+        saveVault(freshVault);
+        return freshVault;
+      }
+
+      function saveVault(vault) {
+        localStorage.setItem(STORAGE_KEY, encodeData(vault));
+      }
+
+      let vault = loadOrCreateVault();
+
+      // Check if opened via a Private Multi-Phone Ticket Link (?ticket=...)
+      const urlParams = new URLSearchParams(window.location.search);
+      const ticketParam = urlParams.get("ticket");
+      let activeTicket = null;
+      if (ticketParam) {
+        const decoded = decodeData(ticketParam);
+        if (
+          decoded &&
+          PARTICIPANTS.includes(decoded.g) &&
+          PARTICIPANTS.includes(decoded.r) &&
+          decoded.g !== decoded.r
+        ) {
+          activeTicket = decoded;
+          // Persist ticket match locally so refresh never loses or alters it
+          vault.assignments[activeTicket.g] = activeTicket.r;
+          saveVault(vault);
+        }
+      }
+
+      // =========================================================
+      // 4. DOM REFERENCES
+      // =========================================================
+      const selectEl = document.getElementById("participant-select");
+      const dropdownGroup = document.getElementById("dropdown-group");
+      const ticketBanner = document.getElementById("ticket-banner");
+      const ticketOwnerName = document.getElementById("ticket-owner-name");
+      const revealBtn = document.getElementById("reveal-btn");
+      const welcomeView = document.getElementById("welcome-view");
+      const revealView = document.getElementById("reveal-view");
+      const giftBox = document.getElementById("gift-box");
+      const revealCountEl = document.getElementById("reveal-count");
+      const progressChip = document.getElementById("progress-chip");
+      const cardGiverName = document.getElementById("card-giver-name");
+      const cardReceiverName = document.getElementById("card-receiver-name");
+      const celebrateAgainBtn = document.getElementById("celebrate-again-btn");
+      const lockHideBtn = document.getElementById("lock-hide-btn");
+
+      const pinModal = document.getElementById("pin-modal");
+      const pinModalTitle = document.getElementById("pin-modal-title");
+      const pinModalDesc = document.getElementById("pin-modal-desc");
+      const pinInput = document.getElementById("pin-input");
+      const pinError = document.getElementById("pin-error");
+      const pinCancelBtn = document.getElementById("pin-cancel-btn");
+      const pinConfirmBtn = document.getElementById("pin-confirm-btn");
+
+      const openOrganizerBtn = document.getElementById("open-organizer-btn");
+      const organizerModal = document.getElementById("organizer-modal");
+      const organizerList = document.getElementById("organizer-list");
+      const orgResetBtn = document.getElementById("org-reset-btn");
+      const orgCloseBtn = document.getElementById("org-close-btn");
+      const toastEl = document.getElementById("toast");
+
+      let pendingParticipant = null;
+      let pinMode = "create"; // "create" | "verify"
+      let isAnimatingReveal = false;
+
+      // =========================================================
+      // 5. UI POPULATION & STATE UPDATES
+      // =========================================================
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => toastEl.classList.remove("show"), 2600);
+      }
+
+      function populateDropdown() {
+        const currentVal = selectEl.value;
+        selectEl.innerHTML = '<option value="">-- Choose your name --</option>';
+        PARTICIPANTS.forEach((name) => {
+          const opt = document.createElement("option");
+          opt.value = name;
+          const isRevealed = Boolean(vault.revealed[name]);
+          opt.textContent = isRevealed ? `${name} (Revealed 🔒)` : name;
+          selectEl.appendChild(opt);
+        });
+        if (currentVal) selectEl.value = currentVal;
+
+        const revealedCount = Object.keys(vault.revealed).length;
+        revealCountEl.textContent = revealedCount;
+
+        if (activeTicket) {
+          dropdownGroup.classList.add("hidden");
+          progressChip.classList.add("hidden");
+          ticketBanner.style.display = "block";
+          ticketOwnerName.textContent = activeTicket.g;
+        }
+      }
+
+      // =========================================================
+      // 6. GIFT REVEAL & PRIVACY PIN FLOW
+      // =========================================================
+      function openPinModal(name, mode) {
+        pendingParticipant = name;
+        pinMode = mode;
+        pinInput.value = "";
+        pinError.textContent = "";
+
+        if (mode === "create") {
+          pinModalTitle.textContent = `Hi ${name}! Set a Secret PIN`;
+          pinModalDesc.innerHTML =
+            "Make sure nobody else is looking at your screen. Create a <strong>4-digit Secret PIN</strong> to lock your match so other friends can't peek later.";
+          pinConfirmBtn.textContent = "Reveal Secret 🎁";
+        } else {
+          pinModalTitle.textContent = `Unlock ${name}'s Card`;
+          pinModalDesc.innerHTML =
+            "This secret gift card is already revealed and locked. Enter your <strong>4-digit Secret PIN</strong> to view your saved New Year Friend.";
+          pinConfirmBtn.textContent = "Unlock Card 🔓";
+        }
+
+        pinModal.classList.add("open");
+        setTimeout(() => pinInput.focus(), 120);
+      }
+
+      function closePinModal() {
+        pinModal.classList.remove("open");
+        pendingParticipant = null;
+      }
+
+      function executeRevealAnimation(name, skipAnimation = false) {
+        const friend = activeTicket && activeTicket.g === name
+          ? activeTicket.r
+          : vault.assignments[name];
+
+        sessionStorage.setItem(SESSION_KEY, name);
+        cardGiverName.textContent = name;
+        cardReceiverName.textContent = friend;
+
+        if (skipAnimation) {
+          giftBox.classList.remove("shaking");
+          giftBox.classList.add("opened");
+          welcomeView.classList.add("hidden");
+          revealView.classList.add("active");
+          return;
+        }
+
+        isAnimatingReveal = true;
+        revealBtn.disabled = true;
+        giftBox.classList.remove("opened");
+        giftBox.classList.add("shaking");
+
+        setTimeout(() => {
+          giftBox.classList.remove("shaking");
+          giftBox.classList.add("opened");
+          triggerGrandCelebration();
+
+          setTimeout(() => {
+            welcomeView.classList.add("hidden");
+            revealView.classList.add("active");
+            isAnimatingReveal = false;
+            revealBtn.disabled = false;
+            populateDropdown();
+          }, 420);
+        }, 780);
+      }
+
+      revealBtn.addEventListener("click", () => {
+        if (isAnimatingReveal) return;
+
+        const chosenName = activeTicket ? activeTicket.g : selectEl.value;
+        if (!chosenName) {
+          selectEl.classList.remove("select-error");
+          void selectEl.offsetWidth;
+          selectEl.classList.add("select-error");
+          showToast("Please select your name first!");
+          return;
+        }
+
+        // If opened via private ticket on their own phone and already revealed on this device
+        if (activeTicket && vault.revealed[chosenName]) {
+          if (vault.revealed[chosenName].noPin) {
+            executeRevealAnimation(chosenName, false);
+            return;
+          }
+          openPinModal(chosenName, "verify");
+          return;
+        }
+
+        if (vault.revealed[chosenName]) {
+          openPinModal(chosenName, "verify");
+        } else {
+          openPinModal(chosenName, "create");
+        }
+      });
+
+      pinConfirmBtn.addEventListener("click", () => {
+        const pin = pinInput.value.trim();
+        if (!/^\d{4}$/.test(pin)) {
+          pinError.textContent = "Please enter exactly 4 digits (e.g. 2027).";
+          return;
+        }
+
+        const name = pendingParticipant;
+        if (!name) return;
+
+        if (pinMode === "create") {
+          vault.revealed[name] = {
+            pinHash: hashPin(name, pin),
+            revealedAt: Date.now()
+          };
+          saveVault(vault);
+          closePinModal();
+          executeRevealAnimation(name, false);
+        } else {
+          const record = vault.revealed[name];
+          if (record && record.pinHash === hashPin(name, pin)) {
+            closePinModal();
+            executeRevealAnimation(name, false);
+          } else {
+            pinError.textContent = "Incorrect PIN. Only the owner can view this card.";
+            pinInput.value = "";
+            pinInput.focus();
+          }
+        }
+      });
+
+      pinInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") pinConfirmBtn.click();
+      });
+
+      pinCancelBtn.addEventListener("click", closePinModal);
+
+      celebrateAgainBtn.addEventListener("click", () => {
+        triggerGrandCelebration();
+      });
+
+      lockHideBtn.addEventListener("click", () => {
+        sessionStorage.removeItem(SESSION_KEY);
+        revealView.classList.remove("active");
+        welcomeView.classList.remove("hidden");
+        giftBox.classList.remove("opened", "shaking");
+        selectEl.value = "";
+        populateDropdown();
+        showToast("Your secret is safely locked!");
+      });
+
+      // =========================================================
+      // 7. ORGANIZER TOOLS & MULTI-PHONE INVITE LINKS
+      // =========================================================
+      function renderOrganizerList() {
+        organizerList.innerHTML = "";
+        const baseUrl = window.location.href.split("?")[0];
+
+        PARTICIPANTS.forEach((name) => {
+          const row = document.createElement("div");
+          row.className = "org-row";
+
+          const left = document.createElement("div");
+          left.style.display = "flex";
+          left.style.alignItems = "center";
+          left.style.gap = "8px";
+
+          const nameSpan = document.createElement("span");
+          nameSpan.textContent = name;
+          nameSpan.style.fontWeight = "600";
+
+          const badge = document.createElement("span");
+          const done = Boolean(vault.revealed[name]);
+          badge.className = `org-badge ${done ? "done" : "pending"}`;
+          badge.textContent = done ? "Revealed" : "Pending";
+
+          left.appendChild(nameSpan);
+          left.appendChild(badge);
+
+          const copyBtn = document.createElement("button");
+          copyBtn.type = "button";
+          copyBtn.className = "copy-mini-btn";
+          copyBtn.textContent = "Copy Private Link";
+          copyBtn.addEventListener("click", async () => {
+            const ticket = encodeData({ g: name, r: vault.assignments[name] });
+            const link = `${baseUrl}?ticket=${encodeURIComponent(ticket)}`;
+            try {
+              await navigator.clipboard.writeText(link);
+              copyBtn.textContent = "Copied ✓";
+              showToast(`Copied private link for ${name}`);
+              setTimeout(() => (copyBtn.textContent = "Copy Private Link"), 1800);
+            } catch {
+              prompt(`Copy private invite link for ${name}:`, link);
+            }
+          });
+
+          row.appendChild(left);
+          row.appendChild(copyBtn);
+          organizerList.appendChild(row);
+        });
+      }
+
+      openOrganizerBtn.addEventListener("click", () => {
+        renderOrganizerList();
+        organizerModal.classList.add("open");
+      });
+
+      orgCloseBtn.addEventListener("click", () => {
+        organizerModal.classList.remove("open");
+      });
+
+      orgResetBtn.addEventListener("click", () => {
+        const confirmed = confirm(
+          "Are you sure you want to reset all 23 assignments and generate a brand-new draw? Previous revealed cards will be cleared."
+        );
+        if (!confirmed) return;
+
+        localStorage.removeItem(STORAGE_KEY);
+        sessionStorage.removeItem(SESSION_KEY);
+        vault = loadOrCreateVault();
+        revealView.classList.remove("active");
+        welcomeView.classList.remove("hidden");
+        giftBox.classList.remove("opened", "shaking");
+        selectEl.value = "";
+        populateDropdown();
+        renderOrganizerList();
+        showToast("Fresh 23-person derangement generated!");
+      });
+
+      // Close modals with Escape key or backdrop click
+      [pinModal, organizerModal].forEach((modal) => {
+        modal.addEventListener("click", (e) => {
+          if (e.target === modal) modal.classList.remove("open");
+        });
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          pinModal.classList.remove("open");
+          organizerModal.classList.remove("open");
+        }
+      });
+
+      // =========================================================
+      // 8. LIVE NEW YEAR 2027 COUNTDOWN
+      // =========================================================
+      const targetNewYear = new Date("2027-01-01T00:00:00").getTime();
+      const cdStrip = document.getElementById("countdown-strip");
+      const cdDays = document.getElementById("cd-days");
+      const cdHours = document.getElementById("cd-hours");
+      const cdMins = document.getElementById("cd-mins");
+      const cdSecs = document.getElementById("cd-secs");
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = targetNewYear - now;
+
+        if (diff <= 0) {
+          cdStrip.innerHTML = '<div class="countdown-celebrate">🎉 HAPPY NEW YEAR 2027! 🥂</div>';
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        cdDays.textContent = String(days).padStart(2, "0");
+        cdHours.textContent = String(hours).padStart(2, "0");
+        cdMins.textContent = String(mins).padStart(2, "0");
+        cdSecs.textContent = String(secs).padStart(2, "0");
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // =========================================================
+      // 9. CANVAS FIREWORKS & CONFETTI ENGINE
+      // =========================================================
+      const canvas = document.getElementById("fx-canvas");
+      const ctx = canvas.getContext("2d");
+      let W = (canvas.width = window.innerWidth);
+      let H = (canvas.height = window.innerHeight);
+
+      window.addEventListener("resize", () => {
+        W = canvas.width = window.innerWidth;
+        H = canvas.height = window.innerHeight;
+      });
+
+      const COLORS = ["#fff0b3", "#e5b84b", "#c084fc", "#9333ea", "#ffffff", "#f59e0b"];
+      const confetti = [];
+      const fireworkParticles = [];
+      const rockets = [];
+
+      function spawnConfettiBurst(count = 140) {
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = 4 + Math.random() * 11;
+          confetti.push({
+            x: W * 0.5 + (Math.random() - 0.5) * 140,
+            y: H * 0.42 + (Math.random() - 0.5) * 60,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 5,
+            w: 6 + Math.random() * 6,
+            h: 4 + Math.random() * 5,
+            color: COLORS[Math.floor(Math.random() * COLORS.length)],
+            rot: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 0.22,
+            life: 1,
+            decay: 0.0055 + Math.random() * 0.004
+          });
+        }
+      }
+
+      function launchRocket(targetX, targetY) {
+        rockets.push({
+          x: targetX ?? W * (0.2 + Math.random() * 0.6),
+          y: H + 10,
+          tx: targetX ?? W * (0.2 + Math.random() * 0.6),
+          ty: targetY ?? H * (0.14 + Math.random() * 0.3),
+          vy: -(9 + Math.random() * 4),
+          vx: (Math.random() - 0.5) * 2.2,
+          color: COLORS[Math.floor(Math.random() * COLORS.length)]
+        });
+      }
+
+      function explodeFirework(x, y, baseColor) {
+        const count = 46;
+        for (let i = 0; i < count; i++) {
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.15;
+          const speed = 1.8 + Math.random() * 4.8;
+          fireworkParticles.push({
+            x,
+            y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            color: Math.random() > 0.35 ? baseColor : "#fff0b3",
+            radius: 1.8 + Math.random() * 1.8,
+            life: 1,
+            decay: 0.014 + Math.random() * 0.012
+          });
+        }
+      }
+
+      function triggerGrandCelebration() {
+        spawnConfettiBurst(160);
+        for (let i = 0; i < 5; i++) {
+          setTimeout(() => launchRocket(), i * 240);
+        }
+      }
+
+      // Gentle ambient New Year firework every few seconds
+      setInterval(() => {
+        if (document.visibilityState === "visible" && rockets.length < 2) {
+          launchRocket();
+        }
+      }, 4200);
+
+      function renderLoop() {
+        ctx.clearRect(0, 0, W, H);
+
+        // Rockets
+        for (let i = rockets.length - 1; i >= 0; i--) {
+          const r = rockets[i];
+          r.x += r.vx;
+          r.y += r.vy;
+          r.vy += 0.08;
+
+          ctx.beginPath();
+          ctx.arc(r.x, r.y, 2.5, 0, Math.PI * 2);
+          ctx.fillStyle = "#fff0b3";
+          ctx.fill();
+
+          if (r.vy >= -1.2 || r.y <= r.ty) {
+            explodeFirework(r.x, r.y, r.color);
+            rockets.splice(i, 1);
+          }
+        }
+
+        // Firework sparks
+        for (let i = fireworkParticles.length - 1; i >= 0; i--) {
+          const p = fireworkParticles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.045;
+          p.vx *= 0.985;
+          p.life -= p.decay;
+
+          if (p.life <= 0) {
+            fireworkParticles.splice(i, 1);
+            continue;
+          }
+
+          ctx.save();
+          ctx.globalAlpha = p.life;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+          ctx.fillStyle = p.color;
+          ctx.fill();
+          ctx.restore();
+        }
+
+        // Confetti pieces
+        for (let i = confetti.length - 1; i >= 0; i--) {
+          const c = confetti[i];
+          c.x += c.vx;
+          c.y += c.vy;
+          c.vy += 0.19;
+          c.vx *= 0.99;
+          c.rot += c.rotSpeed;
+          c.life -= c.decay;
+
+          if (c.life <= 0 || c.y > H + 30) {
+            confetti.splice(i, 1);
+            continue;
+          }
+
+          ctx.save();
+          ctx.globalAlpha = Math.min(1, c.life * 1.4);
+          ctx.translate(c.x, c.y);
+          ctx.rotate(c.rot);
+          ctx.fillStyle = c.color;
+          ctx.fillRect(-c.w / 2, -c.h / 2, c.w, c.h);
+          ctx.restore();
+        }
+
+        requestAnimationFrame(renderLoop);
+      }
+
+      requestAnimationFrame(renderLoop);
+
+      // =========================================================
+      // 10. INITIALIZE PAGE & RESTORE UNLOCKED SESSION ON REFRESH
+      // =========================================================
+      populateDropdown();
+
+      const activeTabUser = sessionStorage.getItem(SESSION_KEY);
+      if (
+        activeTabUser &&
+        vault.revealed[activeTabUser] &&
+        (!activeTicket || activeTicket.g === activeTabUser)
+      ) {
+        executeRevealAnimation(activeTabUser, true);
+      }
+    })();
+  </script>
+</body>
+</html>
